@@ -1,0 +1,701 @@
+/* Student Zone Page Styles */
+.student-zone-page {
+  overflow-x: hidden;
+}
+
+/* Hero Section */
+.student-hero-section {
+  background: linear-gradient(135deg, #121212, #1E1E1E);
+  padding: 120px 0 80px;
+  position: relative;
+  overflow: hidden;
+}
+
+.student-hero-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url('https://images.unsplash.com/photo-1585951237318-9ea5e175b891?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=1080&q=80') center/cover;
+  opacity: 0.1;
+  z-index: 0;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+}
+
+.student-badge {
+  display: inline-flex;
+  align-items: center;
+  background: rgba(0, 188, 212, 0.2);
+  border: 1px solid rgba(0, 188, 212, 0.4);
+  border-radius: 50px;
+  padding: 8px 16px;
+  font-size: 0.9rem;
+  color: #00BCD4;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+  gap: 8px;
+  backdrop-filter: blur(5px);
+  -webkit-backdrop-filter: blur(5px);
+}
+
+.student-badge i {
+  font-size: 1.1rem;
+}
+
+.student-title {
+  font-size: 4rem;
+  font-weight: 900;
+  margin-bottom: 1.5rem;
+  background: linear-gradient(45deg, #2196F3, #00BCD4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  text-shadow: 0 5px 30px rgba(33, 150, 243, 0.5);
+  animation: fadeInUp 1s ease-out 0.2s both;
+}
+
+.student-subtitle {
+  font-size: 1.3rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 2rem;
+  max-width: 700px;
+  line-height: 1.6;
+  animation: fadeInUp 1s ease-out 0.4s both;
+}
+
+.student-cta {
+  display: flex;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  animation: fadeInUp 1s ease-out 0.6s both;
+}
+
+.student-hero-image {
+  position: relative;
+  z-index: 1;
+  animation: fadeInRight 1s ease-out both;
+}
+
+.student-card {
+  position: absolute;
+  bottom: -30px;
+  right: 20px;
+  width: 220px;
+  background: linear-gradient(135deg, #2196F3, #00BCD4);
+  border-radius: 16px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+  overflow: hidden;
+  transform: rotate(5deg);
+  animation: float 3s ease-in-out infinite;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: rotate(5deg) translateY(0);
+  }
+  50% {
+    transform: rotate(5deg) translateY(-10px);
+  }
+}
+
+.student-card-header {
+  background: rgba(0, 0, 0, 0.2);
+  padding: 10px 15px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: white;
+  font-weight: 600;
+}
+
+.student-card-body {
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.student-card-photo {
+  width: 50px;
+  height: 50px;
+  background: rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  color: white;
+}
+
+.student-card-info {
+  color: white;
+}
+
+.student-card-info h4 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.student-card-info p {
+  font-size: 0.8rem;
+  margin-bottom: 0;
+  opacity: 0.9;
+}
+
+/* Benefits Section */
+.student-benefits-section {
+  background-color: #121212;
+  padding: 6rem 0;
+  position: relative;
+}
+
+.section-header {
+  margin-bottom: 3rem;
+}
+
+.section-title {
+  font-size: 2.8rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  color: white;
+  position: relative;
+  display: inline-block;
+}
+
+.section-title::after {
+  content: '';
+  position: absolute;
+  bottom: -10px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 80px;
+  height: 4px;
+  background: linear-gradient(90deg, #2196F3, #00BCD4);
+  border-radius: 2px;
+}
+
+.section-subtitle {
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.7);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.benefit-card {
+  background: rgba(30, 30, 45, 0.5);
+  border-radius: 16px;
+  padding: 2rem;
+  height: 100%;
+  transition: all 0.3s ease;
+  position: relative;
+  overflow: hidden;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+}
+
+.benefit-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+  border-color: rgba(33, 150, 243, 0.3);
+}
+
+.benefit-icon {
+  width: 70px;
+  height: 70px;
+  background: linear-gradient(45deg, #2196F3, #00BCD4);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 2rem;
+  color: white;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 10px 20px rgba(33, 150, 243, 0.3);
+}
+
+.benefit-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: white;
+}
+
+.benefit-description {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.benefit-tag {
+  display: inline-block;
+  background: rgba(33, 150, 243, 0.2);
+  color: #2196F3;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 20px;
+  border: 1px solid rgba(33, 150, 243, 0.3);
+}
+
+/* Events Section */
+.student-events-section {
+  background-color: #0A0A0A;
+  padding: 6rem 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.student-events-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url('https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=1080&q=80') center/cover;
+  opacity: 0.05;
+  z-index: 0;
+}
+
+.timeline {
+  position: relative;
+  max-width: 1000px;
+  margin: 4rem auto 0;
+  padding: 0 20px;
+  z-index: 1;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 4px;
+  height: 100%;
+  background: linear-gradient(to bottom, #2196F3, #00BCD4);
+  border-radius: 2px;
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 4rem;
+}
+
+.timeline-date {
+  position: absolute;
+  top: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  background: linear-gradient(45deg, #2196F3, #00BCD4);
+  color: white;
+  border-radius: 50%;
+  width: 80px;
+  height: 80px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  box-shadow: 0 5px 15px rgba(33, 150, 243, 0.4);
+}
+
+.date-inner {
+  text-align: center;
+}
+
+.day {
+  font-size: 1.8rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.month {
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-transform: uppercase;
+}
+
+.timeline-content {
+  background: rgba(30, 30, 45, 0.5);
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  margin-top: 40px;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+  transition: all 0.3s ease;
+}
+
+.timeline-content:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+  border-color: rgba(33, 150, 243, 0.3);
+}
+
+.event-card {
+  overflow: hidden;
+}
+
+.event-image {
+  position: relative;
+  height: 200px;
+  overflow: hidden;
+}
+
+.event-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: all 0.5s ease;
+}
+
+.timeline-content:hover .event-image img {
+  transform: scale(1.05);
+}
+
+.event-badge {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: linear-gradient(45deg, #2196F3, #00BCD4);
+  color: white;
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 5px 12px;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(33, 150, 243, 0.4);
+}
+
+.student-badge-sm {
+  background: linear-gradient(45deg, #00BCD4, #2196F3);
+}
+
+.premiere-badge {
+  background: linear-gradient(45deg, #FF3B6B, #FF8D3F);
+}
+
+.event-content {
+  padding: 1.5rem;
+}
+
+.event-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+  color: white;
+}
+
+.event-description {
+  font-size: 1rem;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 1.5rem;
+  line-height: 1.6;
+}
+
+.event-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.event-detail {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.9rem;
+}
+
+.event-detail i {
+  color: #00BCD4;
+}
+
+/* Student Club Section */
+.student-club-section {
+  background-color: #121212;
+  padding: 6rem 0;
+  position: relative;
+}
+
+.club-content {
+  position: relative;
+  z-index: 1;
+}
+
+.section-badge {
+  display: inline-block;
+  background: linear-gradient(45deg, #2196F3, #00BCD4);
+  color: white;
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 8px 16px;
+  border-radius: 30px;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 12px rgba(33, 150, 243, 0.3);
+}
+
+.section-description {
+  font-size: 1.2rem;
+  color: rgba(255, 255, 255, 0.8);
+  margin-bottom: 2rem;
+  line-height: 1.7;
+}
+
+.club-features {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.club-feature {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  background: rgba(30, 30, 45, 0.5);
+  border-radius: 12px;
+  padding: 1rem 1.5rem;
+  transition: all 0.3s ease;
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.club-feature:hover {
+  transform: translateX(10px);
+  background: rgba(30, 30, 45, 0.7);
+  border-color: rgba(33, 150, 243, 0.3);
+}
+
+.club-feature i {
+  color: #00BCD4;
+  font-size: 1.5rem;
+}
+
+.club-feature span {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: white;
+}
+
+.club-image {
+  position: relative;
+  z-index: 1;
+}
+
+.club-members {
+  position: absolute;
+  bottom: -20px;
+  left: 30px;
+  background: white;
+  border-radius: 16px;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3);
+}
+
+.members-avatars {
+  display: flex;
+}
+
+.member-avatar {
+  width: 36px;
+  height: 36px;
+  background: linear-gradient(45deg, #2196F3, #00BCD4);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-right: -10px;
+  border: 2px solid white;
+}
+
+.members-text {
+  display: flex;
+  flex-direction: column;
+  font-size: 0.9rem;
+  color: #121212;
+}
+
+.members-text strong {
+  font-weight: 700;
+}
+
+/* Signup Section */
+.student-signup-section {
+  background: linear-gradient(45deg, #121212, #1E1E1E);
+  padding: 4rem 0;
+  position: relative;
+  overflow: hidden;
+}
+
+.student-signup-section::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url('https://images.unsplash.com/photo-1585951237318-9ea5e175b891?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&h=1080&q=80') center/cover;
+  opacity: 0.05;
+  z-index: 0;
+}
+
+.signup-container {
+  background: linear-gradient(45deg, #2196F3, #00BCD4);
+  border-radius: 24px;
+  padding: 3rem;
+  position: relative;
+  z-index: 1;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+}
+
+.signup-title {
+  font-size: 2.5rem;
+  font-weight: 800;
+  margin-bottom: 1rem;
+  color: white;
+}
+
+.signup-description {
+  font-size: 1.1rem;
+  color: rgba(255, 255, 255, 0.9);
+  margin-bottom: 0;
+  line-height: 1.7;
+}
+
+/* Animation Keyframes */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Responsive Styles */
+@media (max-width: 1200px) {
+  .student-title {
+    font-size: 3.5rem;
+  }
+  
+  .timeline::before {
+    left: 40px;
+  }
+  
+  .timeline-date {
+    left: 40px;
+    transform: translateX(-50%);
+  }
+}
+
+@media (max-width: 992px) {
+  .student-title {
+    font-size: 3rem;
+  }
+  
+  .student-cta {
+    flex-direction: column;
+    width: 100%;
+  }
+  
+  .student-cta .btn {
+    width: 100%;
+  }
+  
+  .section-title {
+    font-size: 2.5rem;
+  }
+  
+  .signup-title {
+    font-size: 2.2rem;
+  }
+  
+  .timeline-content {
+    margin-left: 70px;
+  }
+}
+
+@media (max-width: 768px) {
+  .student-title {
+    font-size: 2.5rem;
+  }
+  
+  .student-subtitle {
+    font-size: 1.1rem;
+  }
+  
+  .section-title {
+    font-size: 2.2rem;
+  }
+  
+  .section-title::after {
+    width: 60px;
+  }
+  
+  .club-feature {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.5rem;
+  }
+  
+  .signup-container {
+    padding: 2rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .student-title {
+    font-size: 2.2rem;
+  }
+  
+  .student-subtitle {
+    font-size: 1rem;
+  }
+  
+  .section-title {
+    font-size: 2rem;
+  }
+  
+  .event-details {
+    flex-direction: column;
+    gap: 0.8rem;
+  }
+  
+  .club-members {
+    position: relative;
+    bottom: auto;
+    left: auto;
+    margin-top: -30px;
+    width: 80%;
+  }
+  
+  .signup-container {
+    padding: 1.5rem;
+  }
+}
